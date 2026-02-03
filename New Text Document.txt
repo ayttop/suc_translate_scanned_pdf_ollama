@@ -1,0 +1,371 @@
+
+
+
+
+
+
+
+الحمد لله
+
+الكتاب صور  ممسوح حولته الى دوكس بالوورد اونلاين للحفاظ ع ما به من صور ونص بنغس التنسيق وترجمته باولاما مع الحفاظ ع تنسيقة صور مع نص ونجح باذن الله
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+PS C:\Users\m> cd C:\Users\m\Desktop\tttrrr
+PS C:\Users\m\Desktop\tttrrr> py -3.11 -m venv myenv
+PS C:\Users\m\Desktop\tttrrr> myenv\Scripts\activate
+(myenv) PS C:\Users\m\Desktop\tttrrr> pip install pymupdf pillow arabic-reshaper python-bidi requests
+Collecting pymupdf
+  Downloading pymupdf-1.26.7-cp310-abi3-win_amd64.whl (18.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.4/18.4 MB 1.3 MB/s eta 0:00:00
+Collecting pillow
+  Using cached pillow-12.1.0-cp311-cp311-win_amd64.whl (7.0 MB)
+Collecting arabic-reshaper
+  Using cached arabic_reshaper-3.0.0-py3-none-any.whl (20 kB)
+Collecting python-bidi
+  Using cached python_bidi-0.6.7-cp311-cp311-win_amd64.whl (161 kB)
+Collecting requests
+  Using cached requests-2.32.5-py3-none-any.whl (64 kB)
+Collecting charset_normalizer<4,>=2
+  Using cached charset_normalizer-3.4.4-cp311-cp311-win_amd64.whl (106 kB)
+Collecting idna<4,>=2.5
+  Using cached idna-3.11-py3-none-any.whl (71 kB)
+Collecting urllib3<3,>=1.21.1
+  Using cached urllib3-2.6.3-py3-none-any.whl (131 kB)
+Collecting certifi>=2017.4.17
+  Using cached certifi-2026.1.4-py3-none-any.whl (152 kB)
+Installing collected packages: python-bidi, arabic-reshaper, urllib3, pymupdf, pillow, idna, charset_normalizer, certifi, requests
+Successfully installed arabic-reshaper-3.0.0 certifi-2026.1.4 charset_normalizer-3.4.4 idna-3.11 pillow-12.1.0 pymupdf-1.26.7 python-bidi-0.6.7 requests-2.32.5 urllib3-2.6.3
+
+[notice] A new release of pip available: 22.3 -> 26.0
+[notice] To update, run: python.exe -m pip install --upgrade pip
+(myenv) PS C:\Users\m\Desktop\tttrrr>  python.exe -m pip install --upgrade pip
+Requirement already satisfied: pip in c:\users\m\desktop\tttrrr\myenv\lib\site-packages (22.3)
+Collecting pip
+  Using cached pip-26.0-py3-none-any.whl (1.8 MB)
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 22.3
+    Uninstalling pip-22.3:
+      Successfully uninstalled pip-22.3
+Successfully installed pip-26.0
+(myenv) PS C:\Users\m\Desktop\tttrrr> dir
+
+
+    Directory: C:\Users\m\Desktop\tttrrr
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----          2/2/2026   4:59 PM                myenv
+-a----          2/2/2026   4:52 PM         197611 1 1.pdf
+-a----          2/2/2026   5:04 PM           8841 1.py
+
+
+(myenv) PS C:\Users\m\Desktop\tttrrr> python 1.py
+============================================================
+أداة ترجمة كتب PDF مع الحفاظ على الصور والتنسيق
+============================================================
+✓ خادم Ollama متصل
+جاري معالجة: C:\Users\m\Desktop\tttrrr\1 1.pdf
+
+الصفحة 1/3...
+  جاري ترجمة 25 كتلة نصية...
+    [1/25] '& deepseek...' → 'ﻚﻴﺳ ﺐﻳﺩ ﻭ...'
+    [2/25] 'DeepSeek-OCR 2: Visual Causal ...' → 'DeepSeek-OCR 2 :ﺔﻴﺒﺒﺴﻠﻟ ﻲﺋﺮﻣ ﻖ...'
+    [3/25] 'Haoran Wei, Yaofeng Sun, Yukun...' → 'ﻲﻟ ﻥﻮﻛﻮﻳ ،ﻥﻮﺳ ﻎﻨﻴﻓﻭﺎﻳ ،ﻱﺍﻭ ﻥﺍﺭ...'
+    [4/25] 'DeepSeek-AI...' → 'DeepSeek-AI...'
+    [5/25] 'Abstract...' → 'ﺺﺨﻠﻣ...'
+    [6/25] 'We present DeepSeek-OCR 2 to i...' → '.– ﺮﻜﺘﺒﻣ ﺰﻴﻣﺮﺗ ﻡﺍﺪﺨﺘﺳﺍ ﺔﻴﻧﺎﻜﻣﺇ...'
+    [7/25] 'DeepEncoder V2—capable of dyna...' → 'DeepEncoder V2 – ﺓﺭﻮﺼﻟﺍ ﺕﻻﻻﺩ ﻰ...'
+    [8/25] 'Conventional vision-language m...' → '.ﺔﻴﺋﺮﻤﻟﺍ ﺯﻮﻣﺮﻟﺍ ﺔﺠﻟﺎﻌﻣ ﻲﻓ ﺖﺑﺎﺛ...'
+    [9/25] 'raster-scan order (top-left to...' → '.ﻪﻟﺎﺧﺩﺇ ﺪﻨﻋ ﺖﺑﺎﺛ ﻊﺿﻮﻣ ﺰﻴﻣﺮﺗ ﻊﻣ...'
+    [10/25] 'LLMs. However, this contradict...' → '.ﻚﻟﺫ ﻦﻣ ﻢﻏﺮﻟﺍ ﻰﻠﻋ ،ﺔﻧﻭﺮﻤﺑ ﺰﻴﻤﺘ...'
+    [11/25] 'semantically coherent scanning...' → '.ﺹﻮﺼﺨﻟﺍ ﻪﺟﻭ ﻰﻠﻋﻭ .ﺔﻳﺮﻫﻮﺟ ﺔﻴﻘﻄﻨ...'
+    [12/25] 'for images with complex layout...' → '.ﺔﻴﺒﺒﺴﻟﺍ ﺔﻗﻼﻌﻟﺍ ﻰﻠﻋ ﺪﻤﺘﻌﻳ ﻼﺴﻠﺴ...'
+    [13/25] 'processing. Inspired by this c...' → '.ﻦﻴﻜﻤﺘﻟ DeepEncoder V2 ﻢﻴﻤﺼﺗ ﻢ...'
+    [14/25] 'the encoder with causal reason...' → '.ﻲﻛﺫ ﻞﻜﺸﺑ ﺔﻳﺮﺼﺒﻟﺍ ﺕﺎﻣﻮﻠﻌﻤﻟﺍ ﺐﻴ...'
+    [15/25] 'tokens prior to LLM-based cont...' → '.ﺍﺪﻳﺪﺟ ﺎﺟﺫﻮﻤﻧ ﻞﻤﻌﻟﺍ ﺍﺬﻫ ﻒﺸﻜﺘﺴﻳ...'
+    [16/25] 'whether 2D image understanding...' → '؟ﻲﺋﺎﻨﺛ ﻲﻟﺎﺘﺘﻣ ﻒﻴﻨﺼﺗ ﻡﺎﻈﻧ ﻝﻼﺧ ﻦ...'
+    [17/25] 'causal reasoning structures, t...' → '.ﻖﻴﺒﻄﺘﻟﺍ ﺔﻴﻧﺎﻜﻣﺇ ﻊﻣ ﺍﺪﻳﺪﺟ ﺎﻳﺭﺎ...'
+    [18/25] 'to achieve genuine 2D reasonin...' → '.ﻲﻓ ﻡﺎﻋ ﻞﻜﺸﺑ ﺝﺫﺎﻤﻨﻟﺍ ﻥﺍﺯﻭﺃﻭ ﺩﺍ...'
+    [19/25] 'http://github.com/deepseek—ai/...' → 'http://github.com/deepseek–ai/...'
+    [20/25] 'DeepEncoderDeepEncoder V2...' → '2 ﺔﺨﺴﻧ ،ﻖﻴﻤﻋ ﺮﻔﺸﻣ...'
+    [21/25] 'Figure 1 | We substitute the C...' → '.(LLM) ﺮﻴﺒﻛ ﻱﻮﻐﻟ ﺝﺫﻮﻤﻧ ﻉﻮﻧ ﻦﻣ ...'
+    [22/25] 'architecture. By customizing t...' → '.ﻲﺋﺎﻨﺜﻟﺍ ﻩﺎﺒﺘﻧﻻﺍ ﺔﻳﺮﺼﺒﻟﺍ ﺯﻮﻣﺮﻟ...'
+    [23/25] 'while learnable queries adopt ...' → '.ﺔﻴﺋﺮﻤﻟﺍ ﺮﺻﺎﻨﻌﻟﺍ ﻊﻴﻤﺟ ﻰﻠﻋ ﺰﻛﺮﻳ...'
+    [24/25] 'tokens and preceding queries, ...' → '.ﺓﺭﻮﺼﻟﺍ ﻯﻮﺘﺴﻣ ﻰﻠﻋ ﻲﺠﻳﺭﺪﺘﻟﺍ ﺔﻴﺒ...'
+    [25/25] 'information....' → '.ﺕﺎﻣﻮﻠﻌﻣ...'
+  جاري كتابة النصوص المترجمة...
+
+الصفحة 2/3...
+  جاري ترجمة 5 كتلة نصية...
+    [1/5] 'Pythagorean Theorem...' → 'ﺱﺭﻮﻏﺎﺜﻴﻓ ﺔﻳﺮﻈﻧ...'
+    [2/5] 'MATH...' → 'ﺕﺎﻴﺿﺎﻳﺮﻟﺍ...'
+    [3/5] 'It states that in a right tria...' → '.ﻉﻼﺿﻷﺍ ﺪﺣﺃ ﻝﻮﻃ ﻊﺑﺮﻣ ﻥﺈﻓ ،ﺔﻳﻭﺍﺰ...'
+    [4/5] 'of the hypotenuse equals the s...' → '.…ﻝﺍ ﻲﻌﺑﺮﻣ ﻉﻮﻤﺠﻣ ﻱﻭﺎﺴﻳ ﺮﺗﻮﻟﺍ ﻝ...'
+    [5/5] 'other two sides...' → 'ﻥﺍﺮﺧﻵﺍ ﻥﺎﺒﻧﺎﺠﻟﺍ...'
+  جاري كتابة النصوص المترجمة...
+
+الصفحة 3/3...
+  جاري ترجمة 5 كتلة نصية...
+    [1/5] 'hypotenuse,...' → 'ﺮﺗﻮﻟﺍ ﻊﻠﺿ...'
+    [2/5] 'lengths...' → 'ﻝﺍﻮﻃﻷﺍ...'
+    [3/5] 'of...' → 'ﻦﻣ...'
+    [4/5] 'sides...' → 'ﻉﻼﺿﻷﺍ...'
+    [5/5] 'AC...' → 'AC...'
+  جاري كتابة النصوص المترجمة...
+
+✓ تم إنشاء الكتاب المترجم: C:\Users\m\Desktop\tttrrr\z.pdf
+Traceback (most recent call last):
+  File "C:\Users\m\Desktop\tttrrr\1.py", line 183, in <module>
+    success = extract_and_translate_pdf(INPUT_PDF, OUTPUT_PDF)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\m\Desktop\tttrrr\1.py", line 146, in extract_and_translate_pdf
+    print(f"  - عدد الصفحات: {len(new_doc)}")
+                              ^^^^^^^^^^^^
+  File "C:\Users\m\Desktop\tttrrr\myenv\Lib\site-packages\pymupdf\__init__.py", line 3068, in __len__
+    return self.page_count
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\m\Desktop\tttrrr\myenv\Lib\site-packages\pymupdf\__init__.py", line 5969, in page_count
+    raise ValueError('document closed')
+ValueError: document closed
+(myenv) PS C:\Users\m\Desktop\tttrrr> python 1.py
+Traceback (most recent call last):
+  File "C:\Users\m\Desktop\tttrrr\1.py", line 9, in <module>
+    import easyocr
+ModuleNotFoundError: No module named 'easyocr'
+(myenv) PS C:\Users\m\Desktop\tttrrr>  python 1.py
+============================================================
+أداة ترجمة الكتب الإلكترونية مع الحفاظ على التنسيق
+============================================================
+✓ خادم Ollama متصل
+
+جاري معالجة: 1 1.pdf
+
+الصفحة 1/3...
+  جاري ترجمة 25 جزء نصي...
+Traceback (most recent call last):
+  File "C:\Users\m\Desktop\tttrrr\1.py", line 155, in <module>
+    success = translate_pdf_book(INPUT_PDF, OUTPUT_PDF)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\m\Desktop\tttrrr\1.py", line 121, in translate_pdf_book
+    new_page.insert_text(
+  File "C:\Users\m\Desktop\tttrrr\myenv\Lib\site-packages\pymupdf\__init__.py", line 12610, in insert_text
+    rc = img.insert_text(
+         ^^^^^^^^^^^^^^^^
+  File "C:\Users\m\Desktop\tttrrr\myenv\Lib\site-packages\pymupdf\__init__.py", line 15261, in insert_text
+    xref = self.page.insert_font(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\m\Desktop\tttrrr\myenv\Lib\site-packages\pymupdf\__init__.py", line 12290, in insert_font
+    val = self._insertFont(fontname, bfname, fontfile_str, fontbuffer, set_simple, idx,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\m\Desktop\tttrrr\myenv\Lib\site-packages\pymupdf\__init__.py", line 10186, in _insertFont
+    value = JM_insert_font(pdf, bfname, fontfile,fontbuffer, set_simple, idx, wmode, serif, encoding, ordering)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\m\Desktop\tttrrr\myenv\Lib\site-packages\pymupdf\__init__.py", line 20412, in JM_insert_font
+    RAISEPY(MSG_FILE_OR_BUFFER, PyExc_ValueError)
+  File "C:\Users\m\Desktop\tttrrr\myenv\Lib\site-packages\pymupdf\__init__.py", line 22038, in RAISEPY
+    raise Exception( msg)
+Exception: need font file or buffer
+(myenv) PS C:\Users\m\Desktop\tttrrr> pip install pymupdf requests arabic-reshaper python-bidi
+Requirement already satisfied: pymupdf in .\myenv\Lib\site-packages (1.26.7)
+Requirement already satisfied: requests in .\myenv\Lib\site-packages (2.32.5)
+Requirement already satisfied: arabic-reshaper in .\myenv\Lib\site-packages (3.0.0)
+Requirement already satisfied: python-bidi in .\myenv\Lib\site-packages (0.6.7)
+Requirement already satisfied: charset_normalizer<4,>=2 in .\myenv\Lib\site-packages (from requests) (3.4.4)
+Requirement already satisfied: idna<4,>=2.5 in .\myenv\Lib\site-packages (from requests) (3.11)
+Requirement already satisfied: urllib3<3,>=1.21.1 in .\myenv\Lib\site-packages (from requests) (2.6.3)
+Requirement already satisfied: certifi>=2017.4.17 in .\myenv\Lib\site-packages (from requests) (2026.1.4)
+(myenv) PS C:\Users\m\Desktop\tttrrr> python 1.py
+============================================================
+أداة ترجمة الكتب الإلكترونية مع الحفاظ على التنسيق
+============================================================
+✓ خادم Ollama متصل
+
+جاري معالجة: 1 1.pdf
+
+الصفحة 1/3...
+  جاري ترجمة 25 جزء نصي...
+Traceback (most recent call last):
+  File "C:\Users\m\Desktop\tttrrr\1.py", line 155, in <module>
+    success = translate_pdf_book(INPUT_PDF, OUTPUT_PDF)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\m\Desktop\tttrrr\1.py", line 121, in translate_pdf_book
+    new_page.insert_text(
+  File "C:\Users\m\Desktop\tttrrr\myenv\Lib\site-packages\pymupdf\__init__.py", line 12610, in insert_text
+    rc = img.insert_text(
+         ^^^^^^^^^^^^^^^^
+  File "C:\Users\m\Desktop\tttrrr\myenv\Lib\site-packages\pymupdf\__init__.py", line 15261, in insert_text
+    xref = self.page.insert_font(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\m\Desktop\tttrrr\myenv\Lib\site-packages\pymupdf\__init__.py", line 12290, in insert_font
+    val = self._insertFont(fontname, bfname, fontfile_str, fontbuffer, set_simple, idx,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\m\Desktop\tttrrr\myenv\Lib\site-packages\pymupdf\__init__.py", line 10186, in _insertFont
+    value = JM_insert_font(pdf, bfname, fontfile,fontbuffer, set_simple, idx, wmode, serif, encoding, ordering)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\m\Desktop\tttrrr\myenv\Lib\site-packages\pymupdf\__init__.py", line 20412, in JM_insert_font
+    RAISEPY(MSG_FILE_OR_BUFFER, PyExc_ValueError)
+  File "C:\Users\m\Desktop\tttrrr\myenv\Lib\site-packages\pymupdf\__init__.py", line 22038, in RAISEPY
+    raise Exception( msg)
+Exception: need font file or buffer
+(myenv) PS C:\Users\m\Desktop\tttrrr> pip install pymupdf requests arabic-reshaper python-bidi
+Requirement already satisfied: pymupdf in .\myenv\Lib\site-packages (1.26.7)
+Requirement already satisfied: requests in .\myenv\Lib\site-packages (2.32.5)
+Requirement already satisfied: arabic-reshaper in .\myenv\Lib\site-packages (3.0.0)
+Requirement already satisfied: python-bidi in .\myenv\Lib\site-packages (0.6.7)
+Requirement already satisfied: charset_normalizer<4,>=2 in .\myenv\Lib\site-packages (from requests) (3.4.4)
+Requirement already satisfied: idna<4,>=2.5 in .\myenv\Lib\site-packages (from requests) (3.11)
+Requirement already satisfied: urllib3<3,>=1.21.1 in .\myenv\Lib\site-packages (from requests) (2.6.3)
+Requirement already satisfied: certifi>=2017.4.17 in .\myenv\Lib\site-packages (from requests) (2026.1.4)
+(myenv) PS C:\Users\m\Desktop\tttrrr> ollama list
+NAME                 ID              SIZE      MODIFIED
+translategemma:4b    c49d986b0764    3.3 GB    4 hours ago
+qwen3:4b             359d7dd4bcda    2.5 GB    5 days ago
+1:latest             d9bcb4087319    3.8 GB    8 months ago
+(myenv) PS C:\Users\m\Desktop\tttrrr> python 2.py
+  File "C:\Users\m\Desktop\tttrrr\2.py", line 90
+    input_file = "C:\Users\m\Desktop\tttrrr\1 1.pdf"
+                                                    ^
+SyntaxError: (unicode error) 'unicodeescape' codec can't decode bytes in position 2-3: truncated \UXXXXXXXX escape
+(myenv) PS C:\Users\m\Desktop\tttrrr> python 2.py
+  File "C:\Users\m\Desktop\tttrrr\2.py", line 90
+    input_file = "C:\Users\m\Desktop\tttrrr\1.pdf"
+                                                  ^
+SyntaxError: (unicode error) 'unicodeescape' codec can't decode bytes in position 2-3: truncated \UXXXXXXXX escape
+(myenv) PS C:\Users\m\Desktop\tttrrr> pip install pymupdf requests arabic-reshaper python-bidi
+Requirement already satisfied: pymupdf in .\myenv\Lib\site-packages (1.26.7)
+Requirement already satisfied: requests in .\myenv\Lib\site-packages (2.32.5)
+Requirement already satisfied: arabic-reshaper in .\myenv\Lib\site-packages (3.0.0)
+Requirement already satisfied: python-bidi in .\myenv\Lib\site-packages (0.6.7)
+Requirement already satisfied: charset_normalizer<4,>=2 in .\myenv\Lib\site-packages (from requests) (3.4.4)
+Requirement already satisfied: idna<4,>=2.5 in .\myenv\Lib\site-packages (from requests) (3.11)
+Requirement already satisfied: urllib3<3,>=1.21.1 in .\myenv\Lib\site-packages (from requests) (2.6.3)
+Requirement already satisfied: certifi>=2017.4.17 in .\myenv\Lib\site-packages (from requests) (2026.1.4)
+(myenv) PS C:\Users\m\Desktop\tttrrr>  python 2.py
+Translating: & deepseek ...
+Translating:  ...
+Translating: DeepSeek-OCR 2: Visual Causal ...
+Translating: Haoran Wei, Yaofeng Sun, Yukun...
+Translating:  ...
+Translating: DeepSeek-AI...
+Translating:  ...
+Translating: Abstract ...
+Translating: We present DeepSeek-OCR 2 to i...
+Translating: DeepEncoder V2—capable of dyna...
+Translating: Conventional vision-language m...
+Translating: raster-scan order (top-left to...
+Translating: LLMs. However, this contradict...
+Translating: semantically coherent scanning...
+Translating: for images with complex layout...
+Translating: processing. Inspired by this c...
+Translating: the encoder with causal reason...
+Translating: tokens prior to LLM-based cont...
+Translating: whether 2D image understanding...
+Translating: causal reasoning structures, t...
+Translating: to achieve genuine 2D reasonin...
+Translating: http://github.com/deepseek—ai/...
+Translating:  ...
+Translating: DeepEncoderDeepEncoder V2...
+Translating:  ...
+Translating: Figure 1 | We substitute the C...
+Translating: architecture. By customizing t...
+Translating: while learnable queries adopt ...
+Translating: tokens and preceding queries, ...
+Translating: information. ...
+Translating:  ...
+Translating: Pythagorean Theorem ...
+Translating: MATH ...
+Translating: It states that in a right tria...
+Translating: of the hypotenuse equals the s...
+Translating: other two sides...
+Translating:  ...
+Translating: 2...
+Translating:  ...
+Translating: hypotenuse,...
+Translating:  ...
+Translating: lengths ...
+Translating:  ...
+Translating: of...
+Translating:  ...
+Translating: sides...
+Translating:  ...
+Translating: a...
+Translating: AC...
+Translating:  ...
+Finished! Saved to: C:\Users\m\Desktop\tttrrr\math_book_arabic.pdf
+(myenv) PS C:\Users\m\Desktop\tttrrr>  python 2.py
+C:\Users\m\AppData\Local\Programs\Python\Python311\python.exe: can't open file 'C:\\Users\\m\\Desktop\\tttrrr\\2.py': [Errno 2] No such file or directory
+(myenv) PS C:\Users\m\Desktop\tttrrr> dir
+
+
+    Directory: C:\Users\m\Desktop\tttrrr
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----          2/2/2026   5:20 PM                arial-font
+d-----          2/2/2026   5:24 PM                ayhشغال
+d-----          2/2/2026   4:59 PM                myenv
+d-----          2/2/2026   5:04 PM                pdf_temp
+-a----          2/2/2026  12:01 PM         910354 1.pdf
+-a----          2/2/2026   5:10 PM           7331 1.py
+-a----          2/2/2026   2:23 PM         783174 arial-font.zip
+-a----          2/2/2026   5:20 PM         915212 arial.ttf
+-a----          2/2/2026   5:20 PM          60012 Arialn.ttf
+-a----          2/2/2026   5:20 PM          40980 ArialTh.ttf
+-a----          2/2/2026   5:20 PM          57448 ARIBL0.ttf
+-a----          2/2/2026   5:20 PM          60380 GEO_AI__.TTF
+-a----          2/2/2026   5:20 PM         133220 G_ari_bd.TTF
+-a----          2/2/2026   5:20 PM         144168 G_ari_i.TTF
+
+
+(myenv) PS C:\Users\m\Desktop\tttrrr> python 2.py
+Translating: AN IMPRINT OF PENGUIN RANDOM H...
+Translating: 375 Hudson Street...
+Translating: New York, New York 10014...
+Translating: Copyright © 2018 by James Clea...
+Translating: Penguin supports copyright. Co...
+Translating: complying with copyright laws ...
+Translating: for every reader....
+Translating: Ebook ISBN 9780735211308...
+Translating: While the author has made ever...
+Translating: after publication. Further, th...
+Translating: Version_1...
+Translating: a·tom·ic...
+Translating: əˈ...
+Translating: tämik...
+Translating: 1. ...
+Translating: an extremely small amount of a...
+Translating: 2. ...
+Translating: the source of immense energy o...
+Translating: hab·it...
+Translating: ˈ...
+Translating: hab...
+Translating: ə...
+Translating: t...
+Translating: 1. ...
+Translating: a routine or practice performe...
+Finished! Saved to: C:\Users\m\Desktop\tttrrr\math_book_arabic.pdf
+(myenv) PS C:\Users\m\Desktop\tttrrr>
