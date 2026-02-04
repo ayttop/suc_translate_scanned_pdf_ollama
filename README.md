@@ -13,3 +13,8 @@ Translation of an illustrated book with its pages containing tables, graphs, and
 
 
 The book contained scanned images, which I converted to Word documents online to preserve the original image and text formatting. I then translated it using a word processor while maintaining the original image and text formatting, and it worked successfully.
+
+
+
+
+https://word.cloud.microsoft/
